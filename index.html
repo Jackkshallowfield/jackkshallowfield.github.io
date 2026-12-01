@@ -15,7 +15,7 @@
 <link rel="canonical" href="https://jackkshallowfield.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Dela+Gothic+One&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Dela+Gothic+One&family=Noto+Sans+JP:wght@400;500;700&family=New+Tegomin&family=Yuji+Syuku&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: a creator's own house, firm and quiet like a protest print
    IDEA a two-ink screen-printed poster, JKSF red on black
@@ -137,9 +137,58 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justif
 footer p{margin:0}
 footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}
 footer nav a{min-height:44px;display:inline-flex;align-items:center}
+/* 伝言板: a fire-scorched plank board from 1945, paper slips nailed on, notices in old print */
+.board{background:#0e0a08}
+.board .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,340px);gap:clamp(20px,3vw,36px);align-items:start}
+.board .head{grid-column:1/-1;margin-bottom:0}
+.bd{position:relative;min-height:440px;padding:clamp(76px,7vw,92px) clamp(12px,2.4vw,32px) clamp(24px,3vw,36px);background:#22160e url(board.jpg) 50% 50%/cover;border:12px solid #140d08;box-shadow:inset 0 0 0 1px rgba(255,240,220,.05),inset 0 0 80px rgba(0,0,0,.8),0 16px 36px rgba(0,0,0,.6)}
+.bd-plaque{position:absolute;top:18px;left:50%;margin:0;padding:6px 18px 5px 30px;transform:translateX(-50%) rotate(-1.4deg);background:#a88c62 linear-gradient(rgba(255,240,210,.18),rgba(60,30,10,.25));color:#1a110b;font:400 clamp(25px,2.8vw,33px)/1.2 "Yuji Syuku","New Tegomin","Yu Mincho",serif;letter-spacing:.42em;white-space:nowrap;direction:rtl;unicode-bidi:bidi-override;border-radius:2px;box-shadow:0 4px 10px rgba(0,0,0,.65),inset 0 0 16px rgba(50,22,6,.6)}
+.slips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:28px 20px}
+.slip{position:relative;filter:drop-shadow(0 9px 9px rgba(0,0,0,.55));transform:rotate(var(--r,0deg));animation:pin .55s cubic-bezier(.2,.8,.3,1) both;animation-delay:calc(var(--i,0) * 55ms)}
+.slip[hidden]{display:none}
+.slip::before{content:"";position:absolute;z-index:2;top:8px;left:50%;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d4cdc1 0,#7d756d 38%,#2c2724 76%)}
+.paper{position:relative;padding:26px 16px 16px;background:var(--p,#e9dec5) url(paper.png);background-image:url(paper.png),radial-gradient(ellipse at 18% 12%,rgba(120,78,28,.18),transparent 55%),radial-gradient(ellipse at 88% 92%,rgba(96,62,22,.22),transparent 52%);color:#1d150f;font:400 18px/1.75 "Yuji Syuku","New Tegomin","Yu Mincho","Hiragino Mincho ProN",serif}
+.slip.v .paper{writing-mode:vertical-rl;height:250px;padding:28px 16px 14px}
+.slip.h .paper{width:min(240px,76vw)}
+.paper .msg{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.paper .sig{margin:0;margin-block-start:12px;font-size:13px;line-height:1.6;color:#5b4736;text-align:end}
+.paper .sig .up{text-orientation:upright}
+.slip.v .sig>span{display:block}
+.slip.h .sig>span+span{margin-left:.7em}
+.paper a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+.slip.notice .paper{width:min(340px,80vw);padding:26px 20px 16px;background-color:#efe7d4;font:400 15.5px/1.85 "New Tegomin","Yu Mincho","Hiragino Mincho ProN",serif}
+.notice h3{margin:0 0 8px;padding-bottom:4px;border-bottom:3px double #3a2a1e;font:400 28px/1.2 "New Tegomin","Yu Mincho",serif;text-align:center;letter-spacing:.6em;text-indent:.6em}
+.notice p{margin:0 0 8px;text-indent:1em}
+.notice .seal{display:flex;justify-content:flex-end;margin:4px 0 6px}
+.notice .seal span{display:grid;place-items:center;width:52px;height:52px;border:2px solid #a8232b;border-radius:5px;color:#a8232b;font:400 12px/1.15 "New Tegomin",serif;text-align:center;transform:rotate(-9deg);opacity:.86}
+.notice .src{margin:0;font-size:11.5px;line-height:1.55;color:#6b5645;text-indent:0}
+.stampmark{position:absolute;right:6px;bottom:8px;writing-mode:horizontal-tb;padding:1px 6px;border:2px solid #a8232b;color:#a8232b;font:400 14px/1.3 "New Tegomin",serif;transform:rotate(-12deg);opacity:.9}
+.bd-more{margin:26px 0 0;text-align:center}
+.bd-more button{min-height:44px;padding:0 22px;background:#e9dec5;color:#1d150f;border:0;font:400 16px/1 "New Tegomin","Yu Mincho",serif;cursor:pointer;box-shadow:0 6px 12px rgba(0,0,0,.55)}
+.kiroku{position:relative;padding:24px 20px 20px;background:#efe7d4 url(paper.png);color:#1d150f;font:400 15px/1.7 "New Tegomin","Yu Mincho","Hiragino Mincho ProN",serif;box-shadow:0 14px 28px rgba(0,0,0,.6);transform:rotate(.6deg)}
+.kiroku h3{margin:0;padding-bottom:6px;border-bottom:3px double #8f2a2a;font:400 24px/1.3 "New Tegomin","Yu Mincho",serif;letter-spacing:.3em;text-align:center}
+.kiroku .kr-lead{margin:10px 0 6px;font-size:14px}
+.kiroku label{display:block;margin:14px 0 4px;font-size:15px}
+.kiroku label small{margin-left:6px;font-size:12px;color:#6b5645}
+.kiroku input,.kiroku textarea{display:block;width:100%;margin:0;padding:0 10px;border:1px solid #8a7560;border-radius:0;background:#f8f2e6 repeating-linear-gradient(transparent 0 31px,rgba(143,42,42,.22) 31px 32px);color:#1d150f;font:400 18px/32px "Yuji Syuku","New Tegomin","Yu Mincho",serif}
+.kiroku input{height:34px}
+.kiroku textarea{min-height:162px;resize:vertical}
+.kiroku input:focus,.kiroku textarea:focus{outline:2px solid #8f2a2a;outline-offset:1px}
+.kiroku .count{display:block;margin-top:2px;text-align:right;font-size:12px;color:#6b5645}
+.stampbtn{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin-top:14px;background:#8f2a2a;color:#f8f2e6;border:0;font:400 19px/1 "New Tegomin","Yu Mincho",serif;letter-spacing:.25em;cursor:pointer;box-shadow:0 3px 0 #5c1717}
+.stampbtn:hover{background:#a5302f}
+.stampbtn:disabled{opacity:.6;cursor:wait}
+.kiroku .kr-status{margin:10px 0 0;min-height:1.7em;font-size:14px;color:#8f2a2a}
+.kiroku .kr-note{margin:8px 0 0;font-size:12.5px;line-height:1.75;color:#4f3e30}
+.kiroku .kr-off{margin:14px 0 0;font-size:16px}
+.kiroku .kr-off a{color:#8f2a2a;font-weight:700}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+@keyframes pin{from{opacity:0;transform:translateY(-16px) rotate(calc(var(--r,0deg) - 5deg))}to{opacity:1;transform:rotate(var(--r,0deg))}}
+@media (max-width:900px){.board .wrap{grid-template-columns:minmax(0,1fr)}.kiroku{transform:none}}
+@media (max-width:600px){.bd{border-width:7px;padding:70px 8px 22px}.slips{gap:22px 10px}.slip.v .paper{height:214px;padding:26px 12px 12px}.paper{font-size:16px}}
 @media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.kv{min-height:0;aspect-ratio:4/5;max-height:82vh}.ideals .wrap,.team .wrap{grid-template-columns:minmax(0,1fr)}.prod li{grid-template-columns:150px minmax(0,1fr)}}
-@media (max-width:600px){.proj .card{flex-direction:column}.proj .cover{flex:none;aspect-ratio:16/9;min-height:0;border-right:0;border-bottom:1px solid var(--line)}.rel{grid-template-columns:minmax(0,1fr)}.prod li{grid-template-columns:minmax(0,1fr)}.m b{font-size:17px}.m .mt{padding:10px 12px 14px}.support .box{grid-template-columns:minmax(0,1fr)}.nav ul a{padding:0 9px}}
-@media (prefers-reduced-motion:reduce){.bar{animation:none}html{scroll-behavior:auto}}
+@media (max-width:600px){.proj .card{flex-direction:column}.proj .cover{flex:none;aspect-ratio:16/9;min-height:0;border-right:0;border-bottom:1px solid var(--line)}.rel{grid-template-columns:minmax(0,1fr)}.prod li{grid-template-columns:minmax(0,1fr)}.m b{font-size:17px}.m .mt{padding:10px 12px 14px}.support .box{grid-template-columns:minmax(0,1fr)}.nav ul a{padding:0 9px}.nav nav{max-width:100%}.nav ul{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-right:28px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent)}.nav ul::-webkit-scrollbar{display:none}.nav ul li{flex:none}}
+@media (prefers-reduced-motion:reduce){.bar,.slip{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -155,6 +204,7 @@ footer nav a{min-height:44px;display:inline-flex;align-items:center}
         <li><a href="#project">企画</a></li>
         <li><a href="#ideals">理念</a></li>
         <li><a href="#team">チーム</a></li>
+        <li><a href="#board">伝言板</a></li>
         <li><a href="#support">支援</a></li>
         <li><a href="https://www.youtube.com/@jackkshallowfield3024">YouTube</a></li>
       </ul>
@@ -436,6 +486,44 @@ footer nav a{min-height:44px;display:inline-flex;align-items:center}
   </div>
 </section>
 
+<section class="band board" id="board" aria-labelledby="board-h">
+  <div class="wrap">
+    <div class="head"><h2 id="board-h">伝言板</h2><p>作品の感想、届けたい言葉を、ひとこと貼っていってください。</p></div>
+    <div class="bd">
+      <p class="bd-plaque" aria-hidden="true">傳言板</p>
+      <ul class="slips" id="slips" aria-label="貼り出された伝言">
+        <li class="slip notice" style="--r:-1.2deg;--i:0"><div class="paper">
+          <h3>告</h3>
+          <p>この板は、訪れた方が伝言を書き残すための板です。</p>
+          <p>原爆で焼けた広島の袋町小学校では、人々が焼け残った壁にチョークで、家族や知人の消息をたずねる伝言を書き残しました。その壁の一部は、いまも平和資料館に残されています。この板は、その伝言にならって置いています。</p>
+          <p>作品の感想、届けたい言葉を、ひとことどうぞ。書き込みは確認ののち、貼り出します。</p>
+          <p class="seal"><span>JKSF<br>傳言</span></p>
+          <p class="src">出典：広島市「ひろしま市民と市政」中区版（袋町小学校平和資料館）</p>
+        </div></li>
+        <li class="slip v" style="--r:1.8deg;--i:1"><div class="paper"><p class="msg">ようこそ。感想でも、はげましでも、質問でも、ひとことどうぞ。名前は仮名でかまいません。</p><p class="sig"><span>令和八年十二月二日</span><span class="up">JKSF</span></p></div></li>
+        <li class="slip v" style="--r:-2.2deg;--i:2"><div class="paper"><p class="msg">新作<a href="https://www.youtube.com/watch?v=QnIa2Q9iK8s">『名古屋大空襲の記憶』</a>公開中。観たら、ひとことください。</p><p class="sig"><span>令和八年十二月二日</span><span class="up">JKSF</span></p></div></li>
+      </ul>
+      <p class="bd-more"><button type="button" id="bd-more" hidden>もっと見る</button></p>
+    </div>
+    <form class="kiroku" id="bd-form" novalidate>
+      <h3>傳言記入票</h3>
+      <p class="kr-lead">書いた伝言は、確認ののち板に貼り出します。</p>
+      <div id="bd-fields">
+        <label for="bd-name">お名前<small>仮名でかまいません・20字まで</small></label>
+        <input id="bd-name" name="name" type="text" maxlength="20" autocomplete="nickname">
+        <label for="bd-msg">伝言<small>140字まで</small></label>
+        <textarea id="bd-msg" name="msg" maxlength="140" required aria-describedby="bd-count"></textarea>
+        <span class="count" id="bd-count">0 / 140</span>
+        <p class="hp" aria-hidden="true"><label>この欄は空のままにしてください<input name="website" type="text" tabindex="-1" autocomplete="off"></label></p>
+        <button type="submit" class="stampbtn">板に貼る</button>
+      </div>
+      <p class="kr-off" id="bd-off" hidden>書き込みは、<a href="https://jackkshallowfield.github.io/#board">公式サイトの伝言板</a>からどうぞ。</p>
+      <p class="kr-status" id="bd-status" role="status" aria-live="polite"></p>
+      <p class="kr-note">※本名・住所・連絡先など、個人がわかることは書かないでください。<br>※誹謗中傷・差別・宣伝・リンクは貼り出しません。<br>※送った伝言は、Googleフォームで受け付けます。</p>
+    </form>
+  </div>
+</section>
+
 <section class="band support" id="support">
   <div class="wrap">
     <div class="box">
@@ -566,6 +654,164 @@ footer nav a{min-height:44px;display:inline-flex;align-items:center}
     const g = C[el.dataset.c];
     if (g) el.innerHTML = '<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">' + g() + '</svg>';
   }
+}
+</script>
+<script>
+{
+  // 伝言板. Posts go to a Google Form; posts marked in the owner's sheet come back
+  // through the sheet's published CSV. Live only on the public site.
+  const BOARD = {
+    form: 'https://docs.google.com/forms/d/e/1FAIpQLSeYElHS1KdU7C1FsQEWltTOcis_s3A4RUOFEwIyst-_QNsKBQ/formResponse',
+    name: 'entry.1704022102',
+    msg: 'entry.863338801',
+    csv: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQaaZfA7lj3xEKeTQPxbw5sj5cZUOp5x4Li7ApnLF73cz-BvWs1kPyd6MhGgW14-Eqs7GwW_c5tKigf/pub?gid=748786227&single=true&output=csv',
+    hosts: ['jackkshallowfield.github.io'],
+    show: 15
+  };
+  const live = BOARD.hosts.includes(location.hostname);
+  const list = document.getElementById('slips');
+  const more = document.getElementById('bd-more');
+  const form = document.getElementById('bd-form');
+  const msgEl = document.getElementById('bd-msg');
+  const nameEl = document.getElementById('bd-name');
+  const count = document.getElementById('bd-count');
+  const status = document.getElementById('bd-status');
+  const PAPERS = ['#e9dec5', '#efe6d2', '#ddcfb0', '#e4d6b8', '#d9c9a7'];
+  let s = 29;
+  const rnd = () => (s = s * 16807 % 2147483647) / 2147483647;
+
+  // Rough, hand-torn paper edge.
+  function edge() {
+    const J = () => (rnd() * 1.5).toFixed(2), p = [];
+    for (let i = 0; i <= 4; i++) p.push(`${i * 25}% ${J()}%`);
+    for (let i = 1; i <= 3; i++) p.push(`${100 - J()}% ${i * 25}%`);
+    for (let i = 4; i >= 0; i--) p.push(`${i * 25}% ${100 - J()}%`);
+    for (let i = 3; i >= 1; i--) p.push(`${J()}% ${i * 25}%`);
+    return `polygon(${p.join(',')})`;
+  }
+  for (const p of list.querySelectorAll('.paper')) p.style.clipPath = edge();
+
+  // 2026-12-02 → 令和八年十二月二日
+  const KN = '〇一二三四五六七八九';
+  const kan = n => n < 10 ? KN[n] : n < 20 ? '十' + (n % 10 ? KN[n % 10] : '') : n < 100 ? KN[Math.floor(n / 10)] + '十' + (n % 10 ? KN[n % 10] : '') : String(n);
+  function wareki(d) {
+    const m = /^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(d || '');
+    if (!m) return '';
+    const y = +m[1] - 2018;
+    return '令和' + (y === 1 ? '元' : kan(y)) + '年' + kan(+m[2]) + '月' + kan(+m[3]) + '日';
+  }
+  const today = () => { const d = new Date(); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; };
+  // Japanese text is written top to bottom, like the real notes; other scripts run across.
+  const tate = t => /[぀-ヿ㐀-鿿]/.test(t) && (t.match(/[A-Za-z֐-ࣿ]/g) || []).length < t.length * 0.25;
+
+  function slip(m, i) {
+    const li = document.createElement('li');
+    li.className = 'slip ' + (tate(m.text) ? 'v' : 'h') + (m.pending ? ' pending' : '');
+    li.style.setProperty('--r', ((rnd() - 0.5) * 6).toFixed(1) + 'deg');
+    li.style.setProperty('--i', i);
+    const paper = document.createElement('div');
+    paper.className = 'paper';
+    paper.style.setProperty('--p', PAPERS[Math.floor(rnd() * PAPERS.length)]);
+    paper.style.clipPath = edge();
+    const msg = document.createElement('p');
+    msg.className = 'msg';
+    msg.textContent = m.text;
+    const sig = document.createElement('p');
+    sig.className = 'sig';
+    const who = (m.name || '').trim() || '無記名';
+    const w = document.createElement('span');
+    w.textContent = who;
+    if (/^[\x21-\x7e]{1,6}$/.test(who)) w.className = 'up';
+    const d = document.createElement('span');
+    d.textContent = wareki(m.date);
+    sig.append(d, w);
+    paper.append(msg, sig);
+    if (m.pending) {
+      const st = document.createElement('span');
+      st.className = 'stampmark';
+      st.textContent = '確認待';
+      paper.append(st);
+    }
+    li.append(paper);
+    return li;
+  }
+
+  function parseCSV(t) {
+    const rows = [];
+    let row = [], f = '', q = false;
+    for (let i = 0; i < t.length; i++) {
+      const c = t[i];
+      if (q) {
+        if (c === '"') { if (t[i + 1] === '"') { f += '"'; i++; } else q = false; }
+        else f += c;
+      } else if (c === '"') q = true;
+      else if (c === ',') { row.push(f); f = ''; }
+      else if (c === '\n' || c === '\r') {
+        if (c === '\r' && t[i + 1] === '\n') i++;
+        row.push(f); rows.push(row); row = []; f = '';
+      } else f += c;
+    }
+    if (f || row.length) { row.push(f); rows.push(row); }
+    return rows;
+  }
+
+  more.addEventListener('click', () => {
+    for (const li of list.querySelectorAll('.slip[hidden]')) li.hidden = false;
+    more.hidden = true;
+  });
+
+  if (live) {
+    fetch(BOARD.csv + '&t=' + Math.floor(Date.now() / 60000), { credentials: 'omit' })
+      .then(r => r.ok ? r.text() : '')
+      .then(t => {
+        const rows = parseCSV(t).filter(r => r.length >= 3 && r[2].trim() && !/^#/.test(r[0]));
+        const frag = document.createDocumentFragment();
+        rows.forEach((r, k) => {
+          const li = slip({ date: r[0], name: r[1].slice(0, 20), text: r[2].trim().slice(0, 200) }, k + 3);
+          if (k >= BOARD.show) li.hidden = true;
+          frag.append(li);
+        });
+        list.insertBefore(frag, list.children[1] || null);
+        more.hidden = rows.length <= BOARD.show;
+      })
+      .catch(() => {});
+  } else {
+    document.getElementById('bd-fields').hidden = true;
+    document.getElementById('bd-off').hidden = false;
+  }
+
+  const t0 = Date.now();
+  msgEl.addEventListener('input', () => { count.textContent = msgEl.value.length + ' / 140'; });
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!live) return;
+    const say = x => { status.textContent = x; };
+    const text = msgEl.value.trim(), name = nameEl.value.trim();
+    if (!text) { say('伝言を書いてください。'); msgEl.focus(); return; }
+    if (/https?:|www\.|[a-z0-9-]+\.(com|net|org|info|xyz|top|ru|cn|jp|io|me)\b/i.test(text + ' ' + name)) { say('リンクやURLは貼れません。'); return; }
+    const ok = '受け付けました。確認ののち、板に貼り出します。';
+    if (form.elements.website.value || Date.now() - t0 < 4000) { form.reset(); say(ok); return; }
+    let last = 0;
+    try { last = +localStorage.getItem('jksf-board-last') || 0; } catch (_) {}
+    if (Date.now() - last < 60000) { say('少し時間をおいてから、もう一度どうぞ。'); return; }
+    const btn = form.querySelector('button[type=submit]');
+    btn.disabled = true;
+    say('送っています…');
+    const body = new URLSearchParams();
+    body.append(BOARD.name, name);
+    body.append(BOARD.msg, text);
+    fetch(BOARD.form, { method: 'POST', mode: 'no-cors', body })
+      .then(() => {
+        try { localStorage.setItem('jksf-board-last', String(Date.now())); } catch (_) {}
+        list.insertBefore(slip({ text, name, date: today(), pending: true }, 0), list.children[1] || null);
+        form.reset();
+        count.textContent = '0 / 140';
+        say(ok);
+        if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'board-post', title: '伝言板への書き込み', event: true });
+      })
+      .catch(() => say('送れませんでした。時間をおいて、もう一度どうぞ。'))
+      .finally(() => { btn.disabled = false; });
+  });
 }
 </script>
 <script>

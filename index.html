@@ -121,7 +121,9 @@ h3.w small{display:block;margin-top:2px;font:400 16px/1.3 Anton,Impact,sans-seri
 .team .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,4vw,56px);align-items:start}
 .team .wrap>div>p{margin:14px 0 0;color:var(--mute)}
 .members{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.m{background:var(--panel);border:1px solid var(--line);padding:16px 18px}
+.m{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line)}
+.m img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-bottom:1px solid var(--line)}
+.m .mt{padding:14px 18px 18px}
 .m small{color:var(--redink);font-size:13px;font-weight:700}
 .m b{display:block;margin-top:2px;font-size:21px;line-height:1.4}
 .m p{margin:4px 0 0;color:var(--mute);font-size:14px}
@@ -136,7 +138,7 @@ footer p{margin:0}
 footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}
 footer nav a{min-height:44px;display:inline-flex;align-items:center}
 @media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.kv{min-height:0;aspect-ratio:4/5;max-height:82vh}.ideals .wrap,.team .wrap{grid-template-columns:minmax(0,1fr)}.prod li{grid-template-columns:150px minmax(0,1fr)}}
-@media (max-width:600px){.proj .card{flex-direction:column}.proj .cover{flex:none;aspect-ratio:16/9;min-height:0;border-right:0;border-bottom:1px solid var(--line)}.rel{grid-template-columns:minmax(0,1fr)}.prod li{grid-template-columns:minmax(0,1fr)}.members{grid-template-columns:minmax(0,1fr)}.support .box{grid-template-columns:minmax(0,1fr)}.nav ul a{padding:0 9px}}
+@media (max-width:600px){.proj .card{flex-direction:column}.proj .cover{flex:none;aspect-ratio:16/9;min-height:0;border-right:0;border-bottom:1px solid var(--line)}.rel{grid-template-columns:minmax(0,1fr)}.prod li{grid-template-columns:minmax(0,1fr)}.m b{font-size:17px}.m .mt{padding:10px 12px 14px}.support .box{grid-template-columns:minmax(0,1fr)}.nav ul a{padding:0 9px}}
 @media (prefers-reduced-motion:reduce){.bar{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -426,10 +428,10 @@ footer nav a{min-height:44px;display:inline-flex;align-items:center}
       <p>2026年10月26日、人間とAIの三者で発足しました。</p>
     </div>
     <div class="members">
-      <div class="m"><small>プロデューサー</small><b>宇津田志納</b><p>JACK。企画、映像編集、最終判断。</p></div>
-      <div class="m"><small>AIメンバー</small><b>ChatGPT</b><p>サイトの制作・更新、企画と言葉の共同制作。</p></div>
-      <div class="m"><small>AIメンバー</small><b>Claude</b><p>レビュー、企画と言葉の共同制作。</p></div>
-      <div class="m"><small>ゲストアーティスト</small><b>SUNO</b><p>楽曲づくりの協力者。</p></div>
+      <div class="m"><img src="m-producer.jpg" width="600" height="600" loading="lazy" alt="編集用モニターに向かう、黒いパーカーと赤いマフラーの後ろ姿（アニメ調の絵）"><div class="mt"><small>プロデューサー</small><b>宇津田志納</b><p>JACK。企画、映像編集、最終判断。</p></div></div>
+      <div class="m"><img src="m-chatgpt.jpg" width="600" height="600" loading="lazy" alt="緑の光の中でペンを走らせる人物（ChatGPTのイメージ、アニメ調の絵）"><div class="mt"><small>AIメンバー</small><b>ChatGPT</b><p>サイトの制作・更新、企画と言葉の共同制作。</p></div></div>
+      <div class="m"><img src="m-claude.jpg" width="600" height="600" loading="lazy" alt="赤ペンで原稿に書き込みを入れる人物（Claudeのイメージ、アニメ調の絵）"><div class="mt"><small>AIメンバー</small><b>Claude</b><p>レビュー、企画と言葉の共同制作。</p></div></div>
+      <div class="m"><img src="m-suno.jpg" width="600" height="600" loading="lazy" alt="音符と紫の光に包まれて歌う人物（SUNOのイメージ、アニメ調の絵）"><div class="mt"><small>ゲストアーティスト</small><b>SUNO</b><p>楽曲づくりの協力者。</p></div></div>
     </div>
   </div>
 </section>

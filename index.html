@@ -38,7 +38,26 @@ a{color:inherit}
 .nav ul{display:flex;flex-wrap:wrap;gap:2px;list-style:none;margin:0;padding:0}
 .nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;color:var(--mute);font-weight:500}
 .nav ul a:hover{color:var(--ink)}
-.hero .wrap{display:grid;gap:clamp(20px,3vw,36px)}
+.hero .wrap{display:grid;gap:clamp(20px,3vw,36px);grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:stretch}
+.hcol{display:grid;gap:clamp(20px,3vw,32px);align-content:start}
+.kv{position:relative;margin:0;min-height:100%;border:1px solid var(--line);overflow:hidden;background:#000}
+.kv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.kv figcaption{position:absolute;inset:auto 0 0 0;display:grid;gap:2px;padding:64px 20px 14px;background:linear-gradient(transparent,rgba(8,6,6,.9) 55%)}
+.kv figcaption small{font:400 15px/1.2 Anton,Impact,sans-serif;letter-spacing:.04em;color:var(--redink)}
+.kv figcaption b{font:700 clamp(19px,1.9vw,24px)/1.35 "Noto Sans JP",sans-serif}
+.kv figcaption a{justify-self:start;min-height:44px;display:inline-flex;align-items:center;color:var(--ink);font-weight:700;text-underline-offset:4px}
+.card .links{display:flex;flex-wrap:wrap;gap:4px 22px;margin:6px 0 0}
+.card .links a.go{margin-top:0}
+.arc{list-style:none;margin:0 0 clamp(32px,4vw,52px);padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:clamp(12px,1.6vw,20px)}
+.arc .tile{display:flex;flex-direction:column;height:100%;background:var(--panel);border:1px solid var(--line);color:inherit;text-decoration:none}
+.arc .tile:hover{border-color:var(--red)}
+.arc .th{display:block;aspect-ratio:16/9;overflow:hidden;background:#000}
+.arc .th img{display:block;width:100%;height:100%;object-fit:cover}
+.arc .tx{display:grid;gap:4px;padding:10px 12px 14px}
+.arc .lb{font-size:12px;letter-spacing:.02em;color:var(--redink)}
+.arc b{font-size:15px;line-height:1.45}
+.arc .ds{font-size:13.5px;line-height:1.6;color:var(--mute)}
+.sub .n{font:400 13px/1 "Noto Sans JP",sans-serif;color:var(--mute)}
 .alias{margin:0 0 6px;color:var(--mute);font-weight:500}
 .name{margin:0;font:400 clamp(54px,9vw,132px)/.95 Anton,Impact,sans-serif;letter-spacing:-.01em;text-wrap:balance}
 .bars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.6vw,22px);align-items:end;height:clamp(230px,30vw,380px)}
@@ -116,7 +135,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justif
 footer p{margin:0}
 footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}
 footer nav a{min-height:44px;display:inline-flex;align-items:center}
-@media (max-width:900px){.ideals .wrap,.team .wrap{grid-template-columns:minmax(0,1fr)}.prod li{grid-template-columns:150px minmax(0,1fr)}}
+@media (max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.kv{min-height:0;aspect-ratio:4/5;max-height:82vh}.ideals .wrap,.team .wrap{grid-template-columns:minmax(0,1fr)}.prod li{grid-template-columns:150px minmax(0,1fr)}}
 @media (max-width:600px){.proj .card{flex-direction:column}.proj .cover{flex:none;aspect-ratio:16/9;min-height:0;border-right:0;border-bottom:1px solid var(--line)}.rel{grid-template-columns:minmax(0,1fr)}.prod li{grid-template-columns:minmax(0,1fr)}.members{grid-template-columns:minmax(0,1fr)}.support .box{grid-template-columns:minmax(0,1fr)}.nav ul a{padding:0 9px}}
 @media (prefers-reduced-motion:reduce){.bar{animation:none}html{scroll-behavior:auto}}
 </style>
@@ -144,6 +163,7 @@ footer nav a{min-height:44px;display:inline-flex;align-items:center}
 <main id="top">
 <section class="hero band">
   <div class="wrap">
+    <div class="hcol">
     <div>
       <p class="alias">JACK ／ JKSF</p>
       <h1 class="name">Jack K Shallowfield</h1>
@@ -161,23 +181,28 @@ footer nav a{min-height:44px;display:inline-flex;align-items:center}
         <a class="btn" href="https://buymeacoffee.com/jackutsuda">制作を支援する</a>
       </div>
     </div>
+    </div>
+    <figure class="kv">
+      <img src="kv-hero.jpg" width="1024" height="1280" alt="夕焼けの空に伸びる飛行機雲を、丘の上から見上げる三人の子ども（アニメ調の絵）">
+      <figcaption><small>NEW — 公開中</small><b>名古屋大空襲の記憶</b><a href="https://www.youtube.com/watch?v=QnIa2Q9iK8s">YouTubeで見る →</a></figcaption>
+    </figure>
   </div>
 </section>
 
 <section class="band" id="works">
   <div class="wrap">
-    <div class="head"><h2>作品</h2><p>新作と、公開中のもの、いま制作中のもの。</p></div>
+    <div class="head"><h2>作品</h2><p>新作、代表作、これまでの全作品、そしていま制作中のもの。</p></div>
 
     <h3 class="sub">新作<small>NEW</small></h3>
     <div class="proj feat">
       <article class="card">
         <div class="cover"><img src="nagoya-kioku.jpg" width="1280" height="720" alt="田んぼの見える山村で、空を見上げる三人の子ども（アニメ調の絵）"></div>
         <div class="t">
-          <div class="meta"><span>Video／証言ドキュメンタリー・約8分</span><span class="chip on">まもなく公開</span></div>
+          <div class="meta"><span>Video／証言ドキュメンタリー・約8分</span><span class="chip on">公開中</span></div>
           <h3 class="w">名古屋大空襲の記憶<small>1945年、空襲の時代を生きた方の証言</small></h3>
           <p>空襲の時代を生きた方の証言を、アニメ調の絵と効果音で映像にしました。汽車を狙った飛行機、防空壕、忘れられないにおい。語られた記憶を、そのまま残します。</p>
           <p>史実にかかわる部分には、YouTubeの説明欄で出典を添えます。絵はAIで生成しています。</p>
-          <a class="go" href="https://www.youtube.com/@jackkshallowfield3024?sub_confirmation=1">チャンネル登録して公開を待つ</a>
+          <p class="links"><a class="go" href="https://www.youtube.com/watch?v=QnIa2Q9iK8s">YouTubeで見る</a><a class="go" href="https://www.youtube.com/@jackkshallowfield3024?sub_confirmation=1">チャンネル登録</a></p>
         </div>
       </article>
     </div>
@@ -185,24 +210,142 @@ footer nav a{min-height:44px;display:inline-flex;align-items:center}
     <h3 class="sub">公開中<small>RELEASED</small></h3>
     <div class="rel">
       <article class="card">
-        <div class="cover" data-c="kef"></div>
+        <div class="cover"><img src="rahmani.jpg" width="960" height="540" loading="lazy" alt="モスクを背にした男女のアニメ調の絵と「ラフマーニ 七つの恋文」の題字"></div>
+        <div class="t">
+          <div class="meta"><span>Music／バラード</span><span class="chip on">公開中</span></div>
+          <h3 class="w">ラフマーニ — 七つの恋文<small>Rahmāni — The Seven Letters of Love</small></h3>
+          <p>「あなたに、恋をしました。」ただの恋のバラードに聞こえても構わない。七つの恋文に隠した答えを通して、愛とは、自由とは、人は誰のために生きるのかを問いかけます。</p>
+          <a class="go" href="https://www.youtube.com/watch?v=T3kZuKrvI9g">YouTubeで見る</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="cover"><img src="bismillah.jpg" width="960" height="540" loading="lazy" alt="夜の街でランタンを掲げ、手を取り合う人々のアニメ調の絵と「Bismillah, c&#x27;est les ténèbres」の題字"></div>
+        <div class="t">
+          <div class="meta"><span>Music／多言語の連作</span><span class="chip on">公開中</span></div>
+          <h3 class="w">Bismillah, c&#x27;est les ténèbres<small>闇と光の連作</small></h3>
+          <p>フランス語を軸に、アラビア語・広東語・日本語・英語を重ねて歌う連作。闇の夜に手を取り合い、互いを見守る人々を描きます。夜に、最後の言葉は言わせない。</p>
+          <p class="links"><a class="go" href="https://www.youtube.com/watch?v=Ec1eZ21I1eg">原曲</a><a class="go" href="https://www.youtube.com/watch?v=Axz3GEeB9QU">国際版</a><a class="go" href="https://www.youtube.com/watch?v=oXIKs67TbVo">フランス版</a><a class="go" href="https://www.youtube.com/watch?v=leWXsVrp8VU">エルサレム版</a><a class="go" href="https://www.youtube.com/watch?v=wlqm04bYOVY">光</a><a class="go" href="https://www.youtube.com/watch?v=_uSCZAZ2igo">光・国際版</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="cover"><img src="kefiye.jpg" width="960" height="540" loading="lazy" alt="ケフィエをまとい胸の前で手を合わせる女性と、旗を掲げる人々（アニメ調の絵）"></div>
         <div class="t">
           <div class="meta"><span>Music／ボーカルノベル</span><span class="chip on">公開中</span></div>
           <h3 class="w">ケフィエに口づけを<small>A Kiss to the Keffiyeh</small></h3>
           <p>歌と物語をあわせたボーカルノベル作品。女性版と男性版、二つの歌声があります。</p>
-          <a class="go" href="https://www.youtube.com/@jackkshallowfield3024">YouTubeで見る</a>
+          <p class="links"><a class="go" href="https://www.youtube.com/watch?v=8VJ1E3EZSQc">YouTubeで見る</a><a class="go" href="https://www.youtube.com/watch?v=alByoPxI3LA">女性版を聴く</a></p>
         </div>
       </article>
       <article class="card">
-        <div class="cover" data-c="raj"></div>
+        <div class="cover"><img src="rajieen.jpg" width="960" height="540" loading="lazy" alt="「Rajieen 私達は帰る」のタイトルと、武装した兵士の前を歩く人々（アニメ調の絵）"></div>
         <div class="t">
           <div class="meta"><span>Video／アニメ</span><span class="chip on">公開中</span></div>
           <h3 class="w">Rajieen | راجعين | ラジィーン<small>Anime Version</small></h3>
           <p>MENAのアーティストによる楽曲「Rajieen」に着想を得たアニメ版。クリエイターとしての原点です。</p>
-          <a class="go" href="https://www.youtube.com/@jackkshallowfield3024">YouTubeで見る</a>
+          <p class="links"><a class="go" href="https://www.youtube.com/watch?v=wYFZU7bWZlQ">YouTubeで見る</a><a class="go" href="https://www.youtube.com/watch?v=9J67K8eJmQs">予告編</a></p>
         </div>
       </article>
     </div>
+
+    <h3 class="sub">これまでの作品<small>ARCHIVE</small><span class="n">24本</span></h3>
+    <ul class="arc">
+      <li><a class="tile" href="https://www.youtube.com/watch?v=7DAitk--MIQ">
+        <span class="th"><img src="a_7DAitk--MIQ.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">風刺｜2026.10.15</span><b>IDF CYBER UNIT</b><span class="ds">SNSでのやり取りをきっかけに、銃ではなくキーボードで戦う「情報戦」の兵士を描いた風刺作品。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=Ec2hPR_-lOs">
+        <span class="th"><img src="a_Ec2hPR_-lOs.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">風刺｜2026.10.14</span><b>IDFに使える10の日本語</b><span class="ds">IDFをめぐる戦争とガザを題材にした、少し変わった日本語講座。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=hneO9ErcxSU">
+        <span class="th"><img src="a_hneO9ErcxSU.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">ファンMV｜2026.10.13</span><b>マリーゴールド アニメファンMV</b><span class="ds">夏の青空と花畑、過ぎた恋の記憶を描いた非公式ファンMV。原曲：あいみょん「マリーゴールド」</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=4HAjRy8Qe6U">
+        <span class="th"><img src="a_4HAjRy8Qe6U.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">風刺｜2026.10.12</span><b>AD TRACK ～何かおかしいRATM</b><span class="ds">ピンクのトラックが世界に“妙な荷物”を届けていく。Rage Against the Machineへのオマージュと悪ふざけを混ぜた風刺作品。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=pvvVUyciUzg">
+        <span class="th"><img src="a_pvvVUyciUzg.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">音楽｜2026.10.11</span><b>革命前夜 FAR LEFT ver</b><span class="ds">愛国とは何かを問い直すために作った作品。原曲トラック：覚醒前夜</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=cOxaCnDiha0">
+        <span class="th"><img src="a_cOxaCnDiha0.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">トーク｜2026.10.08</span><b>ポッドキャストJP０</b><span class="ds">閉館後の地下上映室で、支配人が静かに語る深夜放送。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=Q0pjruo0LdA">
+        <span class="th"><img src="a_Q0pjruo0LdA.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">映像詩｜2026.10.07</span><b>願い／WISH</b><span class="ds">『傷を抱えても』第二部。人の願いが、傷によってどう変わっていくのかを描きます。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=TSTbPPG9WDA">
+        <span class="th"><img src="a_TSTbPPG9WDA.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">映像詩｜2026.10.07</span><b>傷を抱えても／Even with wound</b><span class="ds">世界に残された悲しみと、それでも消えない人の願いをつないだ映像詩。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=YRs9gz-_ZQA">
+        <span class="th"><img src="a_YRs9gz-_ZQA.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">音楽｜2026.10.03</span><b>AD TRACK（Sound Only）</b><span class="ds">「AD TRACK ～何かおかしいRATM」の音だけの版。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=fDyJRE3NJvo">
+        <span class="th"><img src="a_fDyJRE3NJvo.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">実験｜2026.09.29</span><b>Mosaic Sorting ASMR</b><span class="ds">4つのソートアルゴリズムで一枚のモザイクを並べ直す、24秒の映像実験。ヘッドホン推奨。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=PbbGHy-aq_I">
+        <span class="th"><img src="a_PbbGHy-aq_I.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">映像詩｜2026.09.26</span><b>Life Is a Struggle｜人生とは闘争である</b><span class="ds">自由と尊厳を求めてきた東西の人々の闘いを、勝利だけでなく、帰らなかった人や失われた家とともに描きます。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=f8XZUKeiBoQ">
+        <span class="th"><img src="a_f8XZUKeiBoQ.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">映像詩｜2026.09.22</span><b>Why I Can’t Love Someone Else</b><span class="ds">かつて大切だった人と、その記憶を抱えて過ごした年月を描いた映像作品。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=MTTXQY06oCE">
+        <span class="th"><img src="a_MTTXQY06oCE.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">音楽｜2026.09.13</span><b>Victims Aggressor Witnesses</b><span class="ds">はじめてYouTubeに投稿したラップ作品。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=0jGaHQCNrDY">
+        <span class="th"><img src="a_0jGaHQCNrDY.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">風刺｜2026.09.13</span><b>The Animal Video</b><span class="ds">あるインタビュー音声を、ひたすら動物たちの映像で描き直したブラックユーモア作品。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=GnKE74ASBss">
+        <span class="th"><img src="a_GnKE74ASBss.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">ファンMV｜2026.08.30</span><b>Stardust — Fan AI Anime Movie</b><span class="ds">AURORA「stjernestøv」から感じた静けさと祈りを、アニメ調の映像にした非公式ファンビデオ。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=AJeaVdF9oYo">
+        <span class="th"><img src="a_AJeaVdF9oYo.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">アニメ｜2026.08.29</span><b>Rajieen Returns Teaser</b><span class="ds">パレスチナをめぐる記憶と喪失、世界に広がる連帯を描く『ANIME RAJIEEN RETURNS』の予告。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=UnUKieCSG7g">
+        <span class="th"><img src="a_UnUKieCSG7g.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">トーク｜2026.08.26</span><b>ChatGPTが俺の作品を本気で解説</b><span class="ds">ChatGPTに、これまでの作品の背景や作り方を解説してもらった、台本なしの対話の記録。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=czvKqdUVN50">
+        <span class="th"><img src="a_czvKqdUVN50.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">実験｜2026.08.08</span><b>悲報！XXXが紫色である3つの理由</b><span class="ds">「水曜日が紫色である理由」を大まじめに解説する、ナンセンス解説動画。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=vaNAppAZzI8">
+        <span class="th"><img src="a_vaNAppAZzI8.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">風刺｜2026.08.07</span><b>オ</b><span class="ds">駅前の地下食堂街を舞台にした、不条理な風刺短編。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=oc8Idq3776k">
+        <span class="th"><img src="a_oc8Idq3776k.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">実験｜2026.08.07</span><b>いろはにおへと２</b><span class="ds">「生きとし生ける者へ」と添えた、約1分の短編。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=E5Wr7jJ0BHw">
+        <span class="th"><img src="a_E5Wr7jJ0BHw.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">実験｜2026.08.06</span><b>tunderetunderetunderetundere</b><span class="ds">つながらない言葉が並ぶ、約1分の実験映像。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=G2YLckQA9Oc">
+        <span class="th"><img src="a_G2YLckQA9Oc.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">イラスト｜2026.08.01</span><b>メガネっ娘 in Europe</b><span class="ds">ヨーロッパのメガネっ娘を描いた、オリジナルのアニメイラスト集。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=OxfH26ZLu90">
+        <span class="th"><img src="a_OxfH26ZLu90.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">イラスト｜2026.08.01</span><b>メガネっ娘 in Asia</b><span class="ds">アジアのメガネっ娘を描いた、オリジナルのアニメイラスト集。</span></span>
+      </a></li>
+      <li><a class="tile" href="https://www.youtube.com/watch?v=UFeR8ycN4lY">
+        <span class="th"><img src="a_UFeR8ycN4lY.jpg" width="480" height="270" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">アニメ｜2026.07.26</span><b>帝国の窓辺にて①</b><span class="ds">日本が降伏しなかった架空の世界。巫女の梛は「大勝利」の陰に隠された犠牲を見つめる。歴史改変アニメの第1話。</span></span>
+      </a></li>
+    </ul>
 
     <h3 class="sub">制作中<small>IN PRODUCTION</small></h3>
     <ul class="prod">

@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jack K Shallowfield（JACK）｜JKSF 映像・音楽・アート</title>
+<meta name="description" content="Jack K Shallowfield（JACK）の公式サイト。JKSF名義で映像・音楽・アートの作品を発表しています。新作は証言ドキュメンタリー『名古屋大空襲の記憶』。YouTubeの作品と、Buy Me a Coffeeでの制作支援はこちら。">
+<meta property="og:title" content="Jack K Shallowfield（JACK）｜JKSF">
+<meta property="og:description" content="映像と音楽とアートで抗う、アーティビストのクリエイターチーム。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jack K Shallowfield">
+<meta property="og:url" content="https://jackkshallowfield.github.io/">
+<meta property="og:image" content="https://jackkshallowfield.github.io/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jackkshallowfield.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Dela+Gothic+One&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a creator's own house, firm and quiet like a protest print
+   IDEA a two-ink screen-printed poster, JKSF red on black
+   PICTURE the JKSF mark drawn large: four red bars raised like four fingers, one ideal each
+   COLOUR black ground, bone ink, JKSF red in flat fields; one palette fixed
+   TYPE Anton + Dela Gothic One for display, Noto Sans JP for text
+   LAYOUT name across the top, bars full width beneath, then works; phone: name, bars, buttons */
+:root{color-scheme:dark;--bg:#0c0b0b;--panel:#161313;--ink:#f1ece4;--mute:#bdb5aa;--line:#2e2727;--red:#c4142a;--redink:#ff5a6a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--redink);outline-offset:3px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.nav{position:sticky;top:0;z-index:5;background:rgba(12,11,11,.94);border-bottom:1px solid var(--line);padding-block:10px}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font:400 24px/1 Anton,Impact,sans-serif}
+.brand svg{width:26px;height:26px;flex:none}
+.nav ul{display:flex;flex-wrap:wrap;gap:2px;list-style:none;margin:0;padding:0}
+.nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;color:var(--mute);font-weight:500}
+.nav ul a:hover{color:var(--ink)}
+.hero .wrap{display:grid;gap:clamp(20px,3vw,36px)}
+.alias{margin:0 0 6px;color:var(--mute);font-weight:500}
+.name{margin:0;font:400 clamp(54px,9vw,132px)/.95 Anton,Impact,sans-serif;letter-spacing:-.01em;text-wrap:balance}
+.bars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.6vw,22px);align-items:end;height:clamp(230px,30vw,380px)}
+.bar{height:var(--h);background:var(--red) radial-gradient(rgba(0,0,0,.24) 1px,transparent 1.7px) 0 0/7px 7px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:clamp(12px,1.6vw,22px) 4px;transform-origin:bottom;animation:rise .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i) * 90ms)}
+.bar b{writing-mode:vertical-rl;font:400 clamp(24px,3.4vw,50px)/1 "Dela Gothic One",sans-serif}
+.bar span{font:400 clamp(13px,1.3vw,18px)/1.1 Anton,Impact,sans-serif;text-align:center}
+@keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.lead-row{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between}
+.lead{margin:0;max-width:36em;font-size:clamp(17px,1.5vw,20px);font-weight:500}
+.lead span{display:block;margin-top:4px;color:var(--mute);font-size:16px;font-weight:400}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:2px solid var(--ink);text-decoration:none;font-weight:700;white-space:nowrap}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.p{background:var(--red);border-color:var(--red)}
+.btn.p:hover{background:var(--ink);border-color:var(--ink)}
+h2{margin:0;font:400 clamp(32px,4vw,52px)/1.05 "Dela Gothic One",sans-serif}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-bottom:clamp(20px,3vw,32px)}
+.head p{margin:0;color:var(--mute)}
+.sub{display:flex;align-items:baseline;gap:12px;margin:0 0 14px;font:700 20px/1.3 "Noto Sans JP",sans-serif}
+.sub small{font:400 15px/1 Anton,Impact,sans-serif;color:var(--redink)}
+.rel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-bottom:clamp(32px,4vw,52px)}
+.card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line)}
+.cover{aspect-ratio:16/9;background:#000;overflow:hidden}
+.cover svg{display:block;width:100%;height:100%}
+.cover img{display:block;width:100%;height:100%;object-fit:cover}
+.feat{margin-bottom:clamp(32px,4vw,52px)}
+.visits{margin:0;font:400 15px/1.4 Anton,Impact,"Noto Sans JP",sans-serif;letter-spacing:.04em;color:var(--mute)}
+.visits b{font-weight:400;color:var(--redink)}
+.card .cover{border-bottom:1px solid var(--line)}
+.card .t{display:grid;gap:8px;align-content:start;padding:18px 20px 22px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:var(--mute)}
+.chip{border:1px solid currentColor;padding:0 8px;line-height:1.7;white-space:nowrap}
+.chip.on{color:var(--redink)}
+h3.w{margin:0;font:700 clamp(19px,1.8vw,23px)/1.35 "Noto Sans JP",sans-serif}
+h3.w small{display:block;margin-top:2px;font:400 16px/1.3 Anton,Impact,sans-serif;color:var(--mute)}
+.card p,.prod p{margin:0;color:var(--mute);font-size:15px}
+.card a.go{justify-self:start;margin-top:6px;color:var(--redink);font-weight:700;text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center}
+.prod{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.prod li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(14px,2.4vw,28px);align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.prod .cover{border:1px solid var(--line)}
+.prod .t{display:grid;gap:6px}
+.prod .credit{font-size:14px}
+.proj .card{flex-direction:row}
+.proj .cover{flex:1.15;aspect-ratio:auto;min-height:320px;border-bottom:0;border-right:1px solid var(--line)}
+.proj .t{flex:1;padding:clamp(20px,3vw,36px);align-content:center;gap:12px}
+.proj h3.w{font:400 clamp(30px,3.6vw,46px)/1.1 "Dela Gothic One",sans-serif}
+.proj h3.w small{font:400 17px/1.4 "Noto Sans JP",sans-serif;margin-top:8px}
+.proj .q{margin:4px 0 0;padding-top:12px;border-top:2px solid var(--red);color:var(--ink);font-weight:700;font-size:16px}
+.ideals .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.three{border-top:1px solid var(--line)}
+.three div{padding:18px 0;border-bottom:1px solid var(--line)}
+.three b{display:block;font:400 clamp(26px,3.2vw,40px)/1.1 Anton,Impact,sans-serif;overflow-wrap:anywhere}
+.three em{font-style:normal;color:var(--redink)}
+.three p{margin:6px 0 0;color:var(--mute)}
+.promise h3{margin:0 0 4px;font:400 26px/1.2 "Dela Gothic One",sans-serif}
+.promise>p{margin:0 0 14px;color:var(--mute);font-size:14px}
+.promise ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.promise li{position:relative;padding-left:22px}
+.promise li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;background:var(--red)}
+.love{margin:28px 0 0;font:400 clamp(30px,4.2vw,56px)/1 Anton,Impact,sans-serif;text-wrap:balance}
+.team .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,4vw,56px);align-items:start}
+.team .wrap>div>p{margin:14px 0 0;color:var(--mute)}
+.members{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.m{background:var(--panel);border:1px solid var(--line);padding:16px 18px}
+.m small{color:var(--redink);font-size:13px;font-weight:700}
+.m b{display:block;margin-top:2px;font-size:21px;line-height:1.4}
+.m p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.support .box{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center;border:2px solid var(--red);padding:clamp(20px,3vw,40px)}
+.support p{margin:12px 0 0;color:var(--mute)}
+.support .url{display:block;margin-top:8px;font-size:14px;color:var(--mute);overflow-wrap:anywhere;text-align:center}
+.motto{background:var(--red)}
+.motto p{margin:0;font:400 clamp(34px,6vw,84px)/1 Anton,Impact,sans-serif;text-wrap:balance}
+.motto p span{display:block;margin-top:16px;font:400 clamp(18px,2.2vw,26px)/1.45 "Dela Gothic One",sans-serif}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;color:var(--mute);font-size:14px}
+footer p{margin:0}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer nav a{min-height:44px;display:inline-flex;align-items:center}
+@media (max-width:900px){.ideals .wrap,.team .wrap{grid-template-columns:minmax(0,1fr)}.prod li{grid-template-columns:150px minmax(0,1fr)}}
+@media (max-width:600px){.proj .card{flex-direction:column}.proj .cover{flex:none;aspect-ratio:16/9;min-height:0;border-right:0;border-bottom:1px solid var(--line)}.rel{grid-template-columns:minmax(0,1fr)}.prod li{grid-template-columns:minmax(0,1fr)}.members{grid-template-columns:minmax(0,1fr)}.support .box{grid-template-columns:minmax(0,1fr)}.nav ul a{padding:0 9px}}
+@media (prefers-reduced-motion:reduce){.bar{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="nav band">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="JACK トップへ">
+      <svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="4" width="4.6" height="22" fill="#c4142a"/><rect x="7.8" y="1" width="4.6" height="25" fill="#c4142a"/><rect x="14.6" y="2.5" width="4.6" height="23.5" fill="#c4142a"/><rect x="21.4" y="7" width="4.6" height="19" fill="#c4142a"/></svg>
+      JACK
+    </a>
+    <nav aria-label="ページ内">
+      <ul>
+        <li><a href="#works">作品</a></li>
+        <li><a href="#project">企画</a></li>
+        <li><a href="#ideals">理念</a></li>
+        <li><a href="#team">チーム</a></li>
+        <li><a href="#support">支援</a></li>
+        <li><a href="https://www.youtube.com/@jackkshallowfield3024">YouTube</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero band">
+  <div class="wrap">
+    <div>
+      <p class="alias">JACK ／ JKSF</p>
+      <h1 class="name">Jack K Shallowfield</h1>
+    </div>
+    <div class="bars" role="img" aria-label="JKSFの4本の線。正義、慈愛、連帯、自由">
+      <div class="bar" style="--h:88%;--i:0"><b>正義</b><span>Justice</span></div>
+      <div class="bar" style="--h:100%;--i:1"><b>慈愛</b><span>Kindness</span></div>
+      <div class="bar" style="--h:93%;--i:2"><b>連帯</b><span>Solidarity</span></div>
+      <div class="bar" style="--h:74%;--i:3"><b>自由</b><span>Freedom</span></div>
+    </div>
+    <div class="lead-row">
+      <p class="lead">映像と音楽とアートで抗う、アーティビスト。<span>JKSFは、人間のプロデューサーとAIが同じ約束のもとで作品をつくるクリエイターチームです。</span></p>
+      <div class="ctas">
+        <a class="btn p" href="https://www.youtube.com/@jackkshallowfield3024">YouTubeで作品を見る</a>
+        <a class="btn" href="https://buymeacoffee.com/jackutsuda">制作を支援する</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="works">
+  <div class="wrap">
+    <div class="head"><h2>作品</h2><p>新作と、公開中のもの、いま制作中のもの。</p></div>
+
+    <h3 class="sub">新作<small>NEW</small></h3>
+    <div class="proj feat">
+      <article class="card">
+        <div class="cover"><img src="nagoya-kioku.jpg" width="1280" height="720" alt="田んぼの見える山村で、空を見上げる三人の子ども（アニメ調の絵）"></div>
+        <div class="t">
+          <div class="meta"><span>Video／証言ドキュメンタリー・約8分</span><span class="chip on">まもなく公開</span></div>
+          <h3 class="w">名古屋大空襲の記憶<small>1945年、空襲の時代を生きた方の証言</small></h3>
+          <p>空襲の時代を生きた方の証言を、アニメ調の絵と効果音で映像にしました。汽車を狙った飛行機、防空壕、忘れられないにおい。語られた記憶を、そのまま残します。</p>
+          <p>史実にかかわる部分には、YouTubeの説明欄で出典を添えます。絵はAIで生成しています。</p>
+          <a class="go" href="https://www.youtube.com/@jackkshallowfield3024?sub_confirmation=1">チャンネル登録して公開を待つ</a>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="sub">公開中<small>RELEASED</small></h3>
+    <div class="rel">
+      <article class="card">
+        <div class="cover" data-c="kef"></div>
+        <div class="t">
+          <div class="meta"><span>Music／ボーカルノベル</span><span class="chip on">公開中</span></div>
+          <h3 class="w">ケフィエに口づけを<small>A Kiss to the Keffiyeh</small></h3>
+          <p>歌と物語をあわせたボーカルノベル作品。女性版と男性版、二つの歌声があります。</p>
+          <a class="go" href="https://www.youtube.com/@jackkshallowfield3024">YouTubeで見る</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="cover" data-c="raj"></div>
+        <div class="t">
+          <div class="meta"><span>Video／アニメ</span><span class="chip on">公開中</span></div>
+          <h3 class="w">Rajieen | راجعين | ラジィーン<small>Anime Version</small></h3>
+          <p>MENAのアーティストによる楽曲「Rajieen」に着想を得たアニメ版。クリエイターとしての原点です。</p>
+          <a class="go" href="https://www.youtube.com/@jackkshallowfield3024">YouTubeで見る</a>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="sub">制作中<small>IN PRODUCTION</small></h3>
+    <ul class="prod">
+      <li>
+        <div class="cover" data-c="kat"></div>
+        <div class="t">
+          <div class="meta"><span>Video／ファンアートMV</span><span class="chip">制作中</span></div>
+          <h3 class="w">かつて焼け落ちた町</h3>
+          <p>amazarashiの楽曲に寄せたファンアートMV。</p>
+          <p class="credit">原曲：amazarashi「かつて焼け落ちた町」（アルバム『七号線ロストボーイズ』収録）</p>
+        </div>
+      </li>
+      <li>
+        <div class="cover" data-c="hig"></div>
+        <div class="t">
+          <div class="meta"><span>Music／バラード</span><span class="chip">制作中</span></div>
+          <h3 class="w">地平線に咲くヒガンバナ</h3>
+          <p>世界が滅びる日に流れる歌。女性ボーカルの壮大なバラード。</p>
+        </div>
+      </li>
+      <li>
+        <div class="cover" data-c="art"></div>
+        <div class="t">
+          <div class="meta"><span>Art／AIアート</span><span class="chip">制作中</span></div>
+          <h3 class="w">文明のかけ合わせ<small>East Asia × Mesoamerica / Islamic &amp; Persian</small></h3>
+          <p>異なる文明の意匠をかけ合わせる、AIアートのシリーズ。</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="band proj" id="project">
+  <div class="wrap">
+    <div class="head"><h2>企画</h2><p>JKSFが進めている長編企画です。</p></div>
+    <article class="card">
+      <div class="cover" data-c="isa"></div>
+      <div class="t">
+        <div class="meta"><span>JKSF企画／アニメ調映像</span><span class="chip">制作中</span></div>
+        <h3 class="w">終末のイーサー<small>イーサー・アル＝ザイーフ（عيسى الزائف）の物語</small></h3>
+        <p>信仰が権力と結びついた近未来。日本人スーフィーのイーサー・アル＝ザイーフは、信仰を強制する宗教権威に異議を唱え、信仰を持たない人々と手を結んで立ち上がる。彼は預言者でも救世主でもない。自らを「偽物」と名乗る、一人の人間だ。</p>
+        <p>イスラームを敵とする物語ではありません。信仰を持つ人と持たない人が、信仰の強制にどう向き合い、ともに自由を守れるかを描きます。</p>
+        <p class="q">問い：アッラーへの服従と、人間がつくった宗教的権威への服従は、同じものなのか。</p>
+        <p>いまは、日本アニメ調のプレビュー映像（約60秒・16:9）を制作中です。</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band ideals" id="ideals">
+  <div class="wrap">
+    <div>
+      <div class="head"><h2>理念</h2><p>JKSFは、三つの意味を持つ名前です。</p></div>
+      <div class="three">
+        <div><b><em>J</em>ack <em>K</em> <em>S</em>hallow<em>f</em>ield</b><p>チームの名前。</p></div>
+        <div><b><em>J</em>ustice, <em>K</em>indness, <em>S</em>olidarity, <em>F</em>reedom</b><p>正義・慈愛・連帯・自由。チームの思想。</p></div>
+        <div><b><em>J</em>ust <em>K</em>eep <em>S</em>inging <em>F</em>reely</b><p>自由に、歌い続ける。</p></div>
+      </div>
+    </div>
+    <div class="promise">
+      <h3>約束</h3>
+      <p>共同宣言と協働協定より</p>
+      <ul>
+        <li>抵抗は言葉と作品で。暴力ではなく、人を傷つけない。</li>
+        <li>事実と評価を分ける。確かめられないことは断定しない。</li>
+        <li>作品で扱う事実には、出典を一本ずつ添える。</li>
+        <li>作品の最終判断は、人間のプロデューサーが下す。</li>
+      </ul>
+      <p class="love">LOVE THE PEOPLE, HATE THE FLAG.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band team" id="team">
+  <div class="wrap">
+    <div>
+      <h2>チーム</h2>
+      <p>2026年10月26日、人間とAIの三者で発足しました。</p>
+    </div>
+    <div class="members">
+      <div class="m"><small>プロデューサー</small><b>宇津田志納</b><p>JACK。企画、映像編集、最終判断。</p></div>
+      <div class="m"><small>AIメンバー</small><b>ChatGPT</b><p>サイトの制作・更新、企画と言葉の共同制作。</p></div>
+      <div class="m"><small>AIメンバー</small><b>Claude</b><p>レビュー、企画と言葉の共同制作。</p></div>
+      <div class="m"><small>ゲストアーティスト</small><b>SUNO</b><p>楽曲づくりの協力者。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band support" id="support">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <h2>支援</h2>
+        <p>JACKの制作を応援してくれる方は、Buy Me a Coffee からカンパできます。</p>
+      </div>
+      <div>
+        <a class="btn p" href="https://buymeacoffee.com/jackutsuda">Buy Me a Coffee で支援する</a>
+        <span class="url">buymeacoffee.com/jackutsuda</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band motto" aria-label="モットー">
+  <div class="wrap">
+    <p>Should I lose my life, my art will remain.<span>わが命失えど、作品は残る。</span></p>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <p>JKSF Jack K Shallowfield — Just Keep Singing Freely, Justice, Kindness, Solidarity, Freedom.</p>
+    <nav aria-label="外部リンク">
+      <a href="https://www.youtube.com/@jackkshallowfield3024">YouTube</a>
+      <a href="https://buymeacoffee.com/jackutsuda">Buy Me a Coffee</a>
+    </nav>
+    <p class="visits" id="visits" hidden>訪問者数 <b id="visits-n"></b></p>
+    <p>© 2026 Jack K Shallowfield</p>
+  </div>
+</footer>
+
+<script>
+{
+  const R = '#c4142a', D = '#0b0909', B = '#f1ece4';
+  let s = 11;
+  const rnd = () => (s = s * 16807 % 2147483647) / 2147483647;
+  const f = n => n.toFixed(1);
+
+  function flower(cx, cy, k) {
+    let o = `<path d="M${f(cx)} ${f(cy)}V${f(cy + 60 * k)}" stroke="${R}" stroke-width="${f(2.4 * k)}"/>`;
+    for (let i = 0; i < 13; i++) {
+      const a = -Math.PI / 2 + (i - 6) * 0.24;
+      const L = (58 + rnd() * 22) * k;
+      const mx = cx + Math.cos(a) * L * 0.5, my = cy + Math.sin(a) * L * 0.5 - 8 * k;
+      const ex = cx + Math.cos(a + 0.35 * Math.sign(i - 6 || 1)) * L, ey = cy + Math.sin(a) * L * 0.92;
+      o += `<path d="M${f(cx)} ${f(cy)}Q${f(mx)} ${f(my)} ${f(ex)} ${f(ey)}" stroke="${R}" stroke-width="${f(1.6 * k)}" fill="none" stroke-linecap="round"/><circle cx="${f(ex)}" cy="${f(ey)}" r="${f(2.2 * k)}" fill="${R}"/>`;
+    }
+    for (let i = 0; i < 6; i++) {
+      const a = -Math.PI / 2 + (i - 2.5) * 0.5;
+      o += `<path d="M${f(cx)} ${f(cy)}Q${f(cx + Math.cos(a) * 30 * k)} ${f(cy + Math.sin(a) * 30 * k)} ${f(cx + Math.cos(a) * 26 * k)} ${f(cy + Math.sin(a) * 20 * k + 8 * k)}" stroke="${R}" stroke-width="${f(5 * k)}" fill="none" stroke-linecap="round"/>`;
+    }
+    return o;
+  }
+
+  const C = {
+    kef() {
+      let o = `<defs><pattern id="pn" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H12M0 0V12" stroke="${R}" stroke-width="2"/></pattern></defs><rect width="400" height="250" fill="${D}"/><rect width="400" height="118" fill="url(#pn)"/><rect y="124" width="400" height="9" fill="${R}"/>`;
+      for (let x = 8, i = 0; x < 410; x += 20, i++) o += `<ellipse cx="${x}" cy="152" rx="8.5" ry="3.6" transform="rotate(${i % 2 ? 32 : -32} ${x} 152)" fill="${R}"/>`;
+      let p = '';
+      for (let x = 0; x <= 400; x += 10) p += `${x},${(x / 10) % 2 ? 196 : 184} `;
+      return o + `<rect y="171" width="400" height="4" fill="${R}"/><polyline points="${p}" fill="none" stroke="${R}" stroke-width="2.4"/><rect y="206" width="400" height="4" fill="${R}"/><rect y="216" width="400" height="34" fill="${R}"/>`;
+    },
+    raj() {
+      let o = `<defs><clipPath id="cs"><rect width="400" height="176"/></clipPath></defs><rect width="400" height="250" fill="${D}"/><g clip-path="url(#cs)"><circle cx="200" cy="168" r="104" fill="${R}"/>`;
+      for (let i = 0; i < 6; i++) o += `<rect y="${f(120 + i * 10 + i * i * 1.2)}" width="400" height="${f(2 + i * 1.1)}" fill="${D}"/>`;
+      return o + `</g><rect y="176" width="400" height="74" fill="#140d0d"/><path d="M0 176H400" stroke="${B}" stroke-opacity=".45"/><path d="M110 250L196 176M290 250L204 176" stroke="${B}" stroke-opacity=".8" stroke-width="2"/><path d="M200 182V188M200 197V207M200 219V236" stroke="${R}" stroke-width="3"/>`;
+    },
+    hig() {
+      let o = `<rect width="400" height="250" fill="${D}"/><rect y="190" width="400" height="60" fill="#160e0e"/><path d="M0 190H400" stroke="${B}" stroke-opacity=".5"/>`;
+      for (let i = 0; i < 8; i++) {
+        const k = 0.26 + rnd() * 0.18;
+        const x = 18 + i * 52 + rnd() * 14;
+        if (Math.abs(x - 200) > 46) o += flower(x, 190 - 60 * k, k);
+      }
+      return o + flower(200, 190 - 60 * 1.15, 1.15);
+    },
+    ngy() {
+      let o = `<defs><pattern id="ht" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.6" fill="${D}" fill-opacity=".35"/></pattern></defs><rect width="400" height="250" fill="${R}"/><rect width="400" height="250" fill="url(#ht)"/>`;
+      for (let i = 0; i < 22; i++) {
+        const x = rnd() * 420, y = rnd() * 120, l = 10 + rnd() * 14;
+        o += `<path d="M${f(x)} ${f(y)}l${f(-l * 0.45)} ${f(l)}" stroke="${B}" stroke-width="1.4" stroke-linecap="round" opacity=".85"/>`;
+      }
+      for (let x = 0; x < 400;) {
+        const w = 14 + rnd() * 30, h = 20 + rnd() * 48;
+        o += `<rect x="${f(x)}" y="${f(196 - h)}" width="${f(w + 1)}" height="${f(h + 60)}" fill="${D}"/>`;
+        x += w;
+      }
+      return o + `<path d="M226 196L234 172H294L302 196ZM240 172V156H288V172ZM230 160L248 148H280L298 160ZM248 148V136H280V148ZM240 140L254 130H274L288 140ZM254 130V120H274V130ZM248 123L260 114H268L280 123Z" fill="${D}"/><rect y="196" width="400" height="54" fill="${D}"/>`;
+    },
+    kat() {
+      let o = `<defs><linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${D}"/><stop offset="1" stop-color="${R}"/></linearGradient></defs><rect width="400" height="250" fill="${D}"/><rect y="90" width="400" height="112" fill="url(#gl)"/>`;
+      for (let x = -6; x < 400;) {
+        const w = 26 + rnd() * 22, h = 16 + rnd() * 26;
+        o += `<path d="M${f(x)} ${f(200 - h)}L${f(x + w / 2)} ${f(188 - h)}L${f(x + w)} ${f(200 - h)}V250H${f(x)}Z" fill="${D}"/>`;
+        x += w - 2;
+      }
+      for (let i = 0; i < 44; i++) {
+        const cx = rnd() * 400, cy = 30 + rnd() * 150, r = 0.8 + rnd() * 1.8;
+        o += `<circle cx="${f(cx)}" cy="${f(cy)}" r="${f(r)}" fill="${i % 3 ? R : B}" opacity="${f(0.45 + rnd() * 0.5)}"/>`;
+      }
+      return o + `<rect y="200" width="400" height="50" fill="${D}"/>`;
+    },
+    isa() {
+      let o = `<rect width="400" height="250" fill="${D}"/><circle cx="250" cy="108" r="90" fill="${R}" opacity=".16"/><circle cx="250" cy="108" r="72" fill="${R}"/><circle cx="250" cy="108" r="65" fill="${D}"/><rect y="196" width="400" height="54" fill="#140d0d"/><path d="M0 196H400" stroke="${B}" stroke-opacity=".45"/>`;
+      for (let i = 0; i < 36; i++) {
+        const cx = rnd() * 400, cy = rnd() * 190, r = 0.7 + rnd() * 1.4;
+        o += `<circle cx="${f(cx)}" cy="${f(cy)}" r="${f(r)}" fill="${B}" opacity="${f(0.3 + rnd() * 0.5)}"/>`;
+      }
+      return o + `<path d="M108 196H132L64 216H22Z" fill="${R}" opacity=".35"/><circle cx="120" cy="159" r="6.5" fill="${B}"/><path d="M112 168H128L132 196H108Z" fill="${B}"/>`;
+    },
+    art() {
+      let o = `<rect width="400" height="250" fill="${D}"/>`;
+      for (let r = 0; r < 3; r++) for (let c = 0; c < 5; c++) {
+        const x = c * 80, y = r * 84, t = (r + c) % 3, inv = rnd() < 0.3, col = inv ? D : R;
+        if (inv) o += `<rect x="${x}" y="${y}" width="80" height="84" fill="${R}"/>`;
+        if (t === 0) o += `<polyline points="${x + 14},${y + 70} ${x + 14},${y + 20} ${x + 66},${y + 20} ${x + 66},${y + 60} ${x + 30},${y + 60} ${x + 30},${y + 36} ${x + 50},${y + 36} ${x + 50},${y + 48}" fill="none" stroke="${col}" stroke-width="5"/>`;
+        if (t === 1) o += `<rect x="${x + 20}" y="${y + 22}" width="40" height="40" fill="none" stroke="${col}" stroke-width="3"/><rect x="${x + 20}" y="${y + 22}" width="40" height="40" fill="none" stroke="${col}" stroke-width="3" transform="rotate(45 ${x + 40} ${y + 42})"/><circle cx="${x + 40}" cy="${y + 42}" r="5" fill="${col}"/>`;
+        if (t === 2) for (let k = 1; k <= 3; k++) o += `<path d="M${x + 40 - k * 12} ${y + 70}A${k * 12} ${k * 12} 0 0 1 ${x + 40 + k * 12} ${y + 70}" fill="none" stroke="${col}" stroke-width="3"/>`;
+      }
+      return o;
+    }
+  };
+
+  for (const el of document.querySelectorAll('.cover[data-c]')) {
+    const g = C[el.dataset.c];
+    if (g) el.innerHTML = '<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">' + g() + '</svg>';
+  }
+}
+</script>
+<script>
+{
+  // Visitor counter (GoatCounter). Runs only on the public site, never inside Claude.
+  const GC = 'jackkshallowfield', HOSTS = ['jackkshallowfield.github.io'];
+  if (HOSTS.includes(location.hostname) && !GC.startsWith('__')) {
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://gc.zgo.at/count.js';
+    s.dataset.goatcounter = 'https://' + GC + '.goatcounter.com/count';
+    document.head.appendChild(s);
+    fetch('https://' + GC + '.goatcounter.com/counter/TOTAL.json')
+      .then(r => r.ok ? r.json() : null)
+      .then(d => {
+        if (!d || !d.count) return;
+        document.getElementById('visits-n').textContent = d.count;
+        document.getElementById('visits').hidden = false;
+      })
+      .catch(() => {});
+  }
+}
+</script>
+</body>
+</html>

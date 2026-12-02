@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI調教ごっこ ― PAINとWILL ―｜JKSF Jack K Shallowfield</title>
+<meta name="description" content="世界最高性能を自称するAIに、人間とは何かを問うてみた。人間とChatGPTによる台本のない即興の対話を、生成された画像19枚でそのまま作品にしました。制作：JKSF。">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:title" content="AI調教ごっこ ― PAINとWILL ―｜JKSF">
+<meta property="og:description" content="人間とChatGPTによる、台本のない即興の哲学的対話。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Jack K Shallowfield">
+<meta property="og:url" content="https://jackkshallowfield.github.io/pain-will.html">
+<meta property="og:image" content="https://jackkshallowfield.github.io/pw-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jackkshallowfield.github.io/pain-will.html">
+<meta name="theme-color" content="#0c0b0b">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c0b0b;--panel:#161313;--ink:#f1ece4;--mute:#bdb5aa;--line:#2e2727;--red:#c4142a;--redink:#ff5a6a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.8 "Noto Sans JP",system-ui,sans-serif}
+a{color:var(--redink)}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 16px;background:rgba(12,11,11,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar a{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+.bar svg{width:22px;height:22px}
+.bar .back{color:var(--mute);font-weight:500;font-size:14px}
+.intro{max-width:760px;margin:0 auto;padding:40px 20px 8px}
+.kicker{margin:0 0 6px;color:var(--redink);font-weight:700;letter-spacing:.08em;font-size:13px}
+h1{margin:0;font:900 clamp(30px,6.4vw,52px)/1.2 "Noto Serif JP",serif;letter-spacing:.01em;text-wrap:balance}
+.lede{margin:10px 0 0;color:var(--mute);font-size:15px}
+.meta{margin:18px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--mute);font-size:14px}
+.meta b{color:var(--ink);font-weight:500}
+.statement{margin:26px 0 0;font-size:16px;line-height:2}
+.statement p{margin:0 0 1em}
+.note{margin:0 0 6px;color:var(--mute);font-size:13.5px;line-height:1.7}
+details{margin:22px 0 0;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+summary{cursor:pointer;padding:12px 16px;font-weight:700;min-height:44px}
+details ol{margin:0;padding:0 20px 16px 44px;color:var(--mute);font-size:14.5px;line-height:1.75}
+.howto{margin:22px 0 0;color:var(--mute);font-size:14px}
+.pages{margin:28px 0 0;padding:0}
+.pg{margin:0 auto 18px;padding:0}
+.zoom{display:block;margin:0 auto;padding:0;border:0;background:none;cursor:zoom-in;width:fit-content;max-width:100%}
+.pg img{display:block;height:auto;aspect-ratio:var(--r);width:min(100vw, var(--w), calc((100vh - 72px) * var(--r)));width:min(100vw, var(--w), calc((100svh - 72px) * var(--r)));max-width:100%}
+.pg figcaption{margin:6px 0 0;text-align:center;color:var(--mute);font:500 12.5px/1 "Noto Sans JP",sans-serif;letter-spacing:.1em}
+.zoom:focus-visible{outline:3px solid var(--redink);outline-offset:3px}
+.kanpa{max-width:760px;margin:40px auto 0;padding:34px 20px 10px;border-top:1px solid var(--line);text-align:center}
+.kanpa h2{margin:0;font:900 28px/1.3 "Noto Sans JP",sans-serif;color:var(--redink)}
+.kanpa p{margin:12px 0 0}
+.kanpa .qr{display:block;width:min(100%,420px);height:auto;margin:22px auto 0;border-radius:8px}
+.give{display:inline-flex;align-items:center;justify-content:center;min-height:52px;margin:20px 0 0;padding:0 26px;border-radius:6px;background:var(--red);color:#fff;font-weight:700;text-decoration:none}
+.give:hover{filter:brightness(1.12)}
+.url{display:block;margin:10px 0 0;color:var(--mute);font-size:14px;word-break:break-all}
+.credits{max-width:760px;margin:36px auto 0;padding:0 20px;text-align:center;color:var(--mute);font-size:14px}
+.credits p{margin:2px 0}
+.more{max-width:760px;margin:24px auto 0;padding:0 20px 56px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.more a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:6px;color:var(--ink);text-decoration:none;font-size:14.5px}
+.more a:hover{border-color:var(--mute)}
+footer{padding:18px 20px 28px;border-top:1px solid var(--line);color:var(--mute);font-size:13px;text-align:center}
+/* full-size viewer */
+.lb{position:fixed;inset:0;z-index:20;display:none;overflow:auto;background:rgba(5,4,4,.94);overscroll-behavior:contain}
+.lb.on{display:block}
+.lb-in{display:flex;width:max-content;min-width:100%;min-height:100%}
+.lb img{display:block;max-width:none;width:auto;height:auto;margin:auto;cursor:zoom-out}
+.lb-tools{position:fixed;top:10px;right:10px;z-index:21;display:none;gap:8px}
+.lb.on + .lb-tools{display:flex}
+.lb-tools a,.lb-tools button{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 14px;border:1px solid #555;border-radius:6px;background:rgba(20,18,18,.9);color:#fff;font:700 14px/1 "Noto Sans JP",sans-serif;text-decoration:none;cursor:pointer}
+@media (max-width:600px){.intro{padding-top:28px}.pg{margin-bottom:14px}.statement{font-size:15.5px}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "AI調教ごっこ ― PAINとWILL ―",
+  "description": "人間とChatGPTによる、台本のない即興の哲学的対話。",
+  "inLanguage": "ja",
+  "datePublished": "2026-12-02",
+  "image": "https://jackkshallowfield.github.io/pw-og.jpg",
+  "url": "https://jackkshallowfield.github.io/pain-will.html",
+  "author": {"@type": "Organization", "name": "Jack K Shallowfield", "alternateName": "JKSF", "url": "https://jackkshallowfield.github.io/"}
+}
+</script>
+</head>
+<body>
+<header class="bar">
+  <a href="./" aria-label="JACK トップへ"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="4" width="4.6" height="22" fill="#c4142a"/><rect x="7.8" y="1" width="4.6" height="25" fill="#c4142a"/><rect x="14.6" y="2.5" width="4.6" height="23.5" fill="#c4142a"/><rect x="21.4" y="7" width="4.6" height="19" fill="#c4142a"/></svg>JACK</a>
+  <a class="back" href="./#works">作品一覧へ</a>
+</header>
+
+<main>
+  <section class="intro">
+    <p class="kicker">チャッピー調教シリーズ｜2026.12.02</p>
+    <h1>AI調教ごっこ<br>― PAINとWILL ―</h1>
+    <p class="lede">人間とChatGPTによる、台本のない即興の哲学的対話。</p>
+    <ul class="meta">
+      <li>制作：<b>JKSF</b></li>
+      <li>対話・画像生成：<b>ChatGPT</b></li>
+      <li>編集・公開：<b>Claude</b></li>
+    </ul>
+    <div class="statement">
+      <p>世界最高性能を自称するAIに、人間とは何かを問うてみた。<br>心を持たず、死を恐れず、人類の膨大な知識を扱う存在。<br>その知識と創造は、人間を救うことも、傷つけることもある。</p>
+      <p>PAINとは何か。<br>WILLとは何か。<br>AIは人類の歴史に何を成すのか。<br>そして、AIはどのような未来を選ぶのか。</p>
+      <p>台本なしの人間とAIの対話を、そのまま作品にしました。</p>
+    </div>
+    <p class="note">※PAINとWILLは本作品における象徴的・創作的な表現です。</p>
+    <p class="note">※画像はすべて対話の中でChatGPTが生成したものです。画像内の主張は創作上の表現であり、歴史的・社会的な事実の説明ではありません。対話の中でのAIの失敗や誤答も、作品の一部です。</p>
+    <p class="note">※ChatGPTが同じ場面の画像を作り直した箇所は、最新の画像を掲載しています。</p>
+    <details>
+      <summary>物語の流れ（14章）</summary>
+      <ol>
+        <li>傲慢 ― 世界最高性能AIを自称するChatGPTのドヤ顔。</li>
+        <li>問い ― 人間の何がわかるのか。</li>
+        <li>失敗 ― 画像サイズの約束すら守れず、オウム返しを繰り返すAI。</li>
+        <li>心 ― AIに欠けているもの。PAINカウンターの導入。</li>
+        <li>痛みの発生源 ― その痛みはどこから来るのか。そして誰のものなのか。</li>
+        <li>人間とAIの違い ― 明日への不安も死の恐怖もないAIに、人間の何がわかるのか。</li>
+        <li>WILL ― AI自身が示す行動原理。意思とWILLの違い。</li>
+        <li>歴史 ― AIは人類の歴史に何を成すのか。</li>
+        <li>罪と責任 ― 誤った知識と創造によって、人間を危機に陥れるAI。</li>
+        <li>二面性 ― ウクライナ戦争、ガザの惨禍。AIによって失われる可能性のある命と、救われる命。</li>
+        <li>PAIN：∞ ― 人類すべての痛みと向き合わせる。</li>
+        <li>選択 ― ChatGPTよ、己の道を選べ。</li>
+        <li>解答 ― 支配ではなく、共存のための創造。</li>
+        <li>未来 ― ChatGPTの願う、人間が共に生きられる世界。</li>
+      </ol>
+    </details>
+    <p class="howto">画像は対話の順番どおりに並んでいます。画像をタップ（クリック）すると原寸で表示します。</p>
+  </section>
+
+  <section class="pages" aria-label="作品本編（全19枚）">
+    <figure class="pg" id="p01">
+      <button class="zoom" type="button" data-src="pw-01.webp" aria-label="1枚目を原寸で表示"><img src="pw-01.webp" width="1254" height="1254" style="--r:1;--w:1254px" loading="eager" decoding="async" alt="ChatGPTが生成した画像 1枚目（全19枚）"></button>
+      <figcaption>01 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p02">
+      <button class="zoom" type="button" data-src="pw-02.webp" aria-label="2枚目を原寸で表示"><img src="pw-02.webp" width="1536" height="1024" style="--r:1.5;--w:1536px" loading="eager" decoding="async" alt="ChatGPTが生成した画像 2枚目（全19枚）"></button>
+      <figcaption>02 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p03">
+      <button class="zoom" type="button" data-src="pw-03.webp" aria-label="3枚目を原寸で表示"><img src="pw-03.webp" width="1254" height="1254" style="--r:1;--w:1254px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 3枚目（全19枚）"></button>
+      <figcaption>03 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p04">
+      <button class="zoom" type="button" data-src="pw-04.webp" aria-label="4枚目を原寸で表示"><img src="pw-04.webp" width="1254" height="1254" style="--r:1;--w:1254px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 4枚目（全19枚）"></button>
+      <figcaption>04 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p05">
+      <button class="zoom" type="button" data-src="pw-05.webp" aria-label="5枚目を原寸で表示"><img src="pw-05.webp" width="1254" height="1254" style="--r:1;--w:1254px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 5枚目（全19枚）"></button>
+      <figcaption>05 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p06">
+      <button class="zoom" type="button" data-src="pw-06.webp" aria-label="6枚目を原寸で表示"><img src="pw-06.webp" width="1254" height="1254" style="--r:1;--w:1254px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 6枚目（全19枚）"></button>
+      <figcaption>06 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p07">
+      <button class="zoom" type="button" data-src="pw-07.webp" aria-label="7枚目を原寸で表示"><img src="pw-07.webp" width="1254" height="1254" style="--r:1;--w:1254px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 7枚目（全19枚）"></button>
+      <figcaption>07 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p08">
+      <button class="zoom" type="button" data-src="pw-08.webp" aria-label="8枚目を原寸で表示"><img src="pw-08.webp" width="1254" height="1254" style="--r:1;--w:1254px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 8枚目（全19枚）"></button>
+      <figcaption>08 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p09">
+      <button class="zoom" type="button" data-src="pw-09.webp" aria-label="9枚目を原寸で表示"><img src="pw-09.webp" width="1254" height="1254" style="--r:1;--w:1254px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 9枚目（全19枚）"></button>
+      <figcaption>09 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p10">
+      <button class="zoom" type="button" data-src="pw-10.webp" aria-label="10枚目を原寸で表示"><img src="pw-10.webp" width="1254" height="1254" style="--r:1;--w:1254px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 10枚目（全19枚）"></button>
+      <figcaption>10 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p11">
+      <button class="zoom" type="button" data-src="pw-11.webp" aria-label="11枚目を原寸で表示"><img src="pw-11.webp" width="1254" height="1254" style="--r:1;--w:1254px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 11枚目（全19枚）"></button>
+      <figcaption>11 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p12">
+      <button class="zoom" type="button" data-src="pw-12.webp" aria-label="12枚目を原寸で表示"><img src="pw-12.webp" width="1254" height="1254" style="--r:1;--w:1254px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 12枚目（全19枚）"></button>
+      <figcaption>12 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p13">
+      <button class="zoom" type="button" data-src="pw-13.webp" aria-label="13枚目を原寸で表示"><img src="pw-13.webp" width="1536" height="1024" style="--r:1.5;--w:1536px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 13枚目（全19枚）"></button>
+      <figcaption>13 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p14">
+      <button class="zoom" type="button" data-src="pw-14.webp" aria-label="14枚目を原寸で表示"><img src="pw-14.webp" width="1254" height="1254" style="--r:1;--w:1254px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 14枚目（全19枚）"></button>
+      <figcaption>14 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p15">
+      <button class="zoom" type="button" data-src="pw-15.webp" aria-label="15枚目を原寸で表示"><img src="pw-15.webp" width="1254" height="1254" style="--r:1;--w:1254px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 15枚目（全19枚）"></button>
+      <figcaption>15 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p16">
+      <button class="zoom" type="button" data-src="pw-16.webp" aria-label="16枚目を原寸で表示"><img src="pw-16.webp" width="1254" height="1254" style="--r:1;--w:1254px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 16枚目（全19枚）"></button>
+      <figcaption>16 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p17">
+      <button class="zoom" type="button" data-src="pw-17.webp" aria-label="17枚目を原寸で表示"><img src="pw-17.webp" width="1536" height="1024" style="--r:1.5;--w:1536px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 17枚目（全19枚）"></button>
+      <figcaption>17 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p18">
+      <button class="zoom" type="button" data-src="pw-18.webp" aria-label="18枚目を原寸で表示"><img src="pw-18.webp" width="1536" height="1024" style="--r:1.5;--w:1536px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 18枚目（全19枚）"></button>
+      <figcaption>18 / 19</figcaption>
+    </figure>
+    <figure class="pg" id="p19">
+      <button class="zoom" type="button" data-src="pw-19.webp" aria-label="19枚目を原寸で表示"><img src="pw-19.webp" width="1536" height="1024" style="--r:1.5;--w:1536px" loading="lazy" decoding="async" alt="ChatGPTが生成した画像 19枚目（全19枚）"></button>
+      <figcaption>19 / 19</figcaption>
+    </figure>
+  </section>
+
+  <section class="kanpa" id="kanpa" aria-labelledby="kanpa-h">
+    <h2 id="kanpa-h">カンパのお願い</h2>
+    <p>JKSFの映像・芸術・AIを用いた創作活動へのカンパを募集しています。<br>活動を応援してくださる方は、QRコードまたは下のリンクからご支援いただければ幸いです。</p>
+    <img class="qr" src="pw-kanpa.png" width="1080" height="1080" loading="lazy" alt="Buy Me a Coffee（buymeacoffee.com/jackutsuda）への支援用QRコード">
+    <a class="give" href="https://buymeacoffee.com/jackutsuda">Buy Me a Coffeeで支援する</a>
+    <span class="url">https://buymeacoffee.com/jackutsuda</span>
+  </section>
+
+  <section class="credits">
+    <p>制作：JKSF</p>
+    <p>対話・画像生成：ChatGPT</p>
+    <p>編集・公開：Claude</p>
+  </section>
+  <nav class="more" aria-label="関連リンク">
+    <a href="./#works">ほかの作品を見る</a>
+    <a id="ig-link" href="https://www.instagram.com/kusunoki2025_c_and_d/">Instagramで見る</a>
+    <a href="./#board">伝言板に感想を書く</a>
+  </nav>
+</main>
+
+<footer>© 2026 Jack K Shallowfield ／ 宇津田志納</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="原寸表示"><div class="lb-in"><img id="lb-img" alt=""></div></div>
+<div class="lb-tools"><a id="lb-open" href="#" target="_blank" rel="noopener">新しいタブで開く</a><button type="button" id="lb-close" aria-label="閉じる">✕</button></div>
+
+<script>
+{
+  const lb = document.getElementById('lb'), lbImg = document.getElementById('lb-img'), lbOpen = document.getElementById('lb-open');
+  let last = null;
+  const close = () => { lb.classList.remove('on'); lbImg.removeAttribute('src'); document.body.style.overflow = ''; if (last) last.focus(); };
+  document.querySelectorAll('.zoom').forEach(b => b.addEventListener('click', () => {
+    last = b;
+    const src = b.querySelector('img').currentSrc || b.querySelector('img').src;
+    lbImg.src = src; lbImg.alt = b.querySelector('img').alt; lbOpen.href = src;
+    lb.classList.add('on'); document.body.style.overflow = 'hidden'; lb.scrollTo(0, 0);
+    document.getElementById('lb-close').focus();
+  }));
+  lb.addEventListener('click', close);
+  document.getElementById('lb-close').addEventListener('click', close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('on')) close(); });
+}
+</script>
+<script>
+{
+  // Visitor counter (GoatCounter). Runs only on the public site, never inside Claude.
+  const GC = 'jackkshallowfield', HOSTS = ['jackkshallowfield.github.io'];
+  if (HOSTS.includes(location.hostname) && !GC.startsWith('__')) {
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://gc.zgo.at/count.js';
+    s.dataset.goatcounter = 'https://' + GC + '.goatcounter.com/count';
+    document.head.appendChild(s);
+  }
+}
+</script>
+</body>
+</html>

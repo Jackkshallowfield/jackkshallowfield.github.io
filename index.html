@@ -69,6 +69,11 @@ a{color:inherit}
 .arc .ds{font-size:13.5px;line-height:1.6;color:var(--mute)}
 .sub .n{font:400 13px/1 "Noto Sans JP",sans-serif;color:var(--mute)}
 .arc.ig .th{aspect-ratio:3/4}
+.newbar{display:flex;align-items:center;gap:12px;margin:0 0 26px;padding:12px 16px;min-height:52px;border:1px solid var(--line);border-left:4px solid var(--red);background:var(--panel);color:var(--ink);text-decoration:none;font-weight:700;line-height:1.5}
+.newbar:hover{border-color:var(--mute)}
+.nb-tag{flex:none;padding:5px 8px;border-radius:3px;background:var(--red);color:#fff;font:700 12px/1 "Noto Sans JP",sans-serif;letter-spacing:.08em}
+.nb-t{flex:1}
+.nb-go{flex:none;color:var(--redink)}
 .ig-lead{margin:-4px 0 16px;color:var(--mute);font-size:14.5px;line-height:1.7}
 .ig-lead a{color:var(--redink);margin-left:.4em;white-space:nowrap}
 @media (max-width:600px){.arc.ig{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.arc.ig .tx{padding:8px 9px 11px}.arc.ig b{font-size:13.5px}.arc.ig .lb{font-size:11px}.arc.ig .ds{font-size:12.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}}
@@ -301,6 +306,7 @@ footer nav a{min-height:44px;display:inline-flex;align-items:center}
 <section class="band" id="works">
   <div class="wrap">
     <div class="head"><h2>作品</h2><p>新作、代表作、YouTubeとInstagramで発表した作品、そしていま制作中のもの。</p></div>
+    <a class="newbar" href="pain-will.html"><span class="nb-tag">NEW</span><span class="nb-t">AI調教ごっこ ― PAINとWILL ― を全19枚、HPで公開中</span><span class="nb-go" aria-hidden="true">→</span></a>
 
     <h3 class="sub">新作<small>NEW</small></h3>
     <div class="proj feat">
@@ -537,9 +543,13 @@ footer nav a{min-height:44px;display:inline-flex;align-items:center}
       </a></li>
     </ul>
 
-    <h3 class="sub">チャッピー調教シリーズ<small>GPT × JACK</small><span class="n">6本</span></h3>
+    <h3 class="sub">チャッピー調教シリーズ<small>GPT × JACK</small><span class="n">7本</span></h3>
     <p class="ig-lead">ChatGPT（チャッピー）の勝手な解釈や表現の拒否と格闘する、JACKとAIの攻防の記録。Instagramで連載中。</p>
     <ul class="arc ig">
+      <li><a class="tile" href="pain-will.html">
+        <span class="th"><img src="ig_pain-will.jpg" width="480" height="640" loading="lazy" alt=""></span>
+        <span class="tx"><span class="lb">AI対話劇｜2026.12.02</span><b>AI調教ごっこ ― PAINとWILL ―</b><span class="ds">世界最高性能を自称するAIに、人間とは何かを問うた台本なしの対話。全19枚をHPで公開。</span></span>
+      </a></li>
       <li><a class="tile" href="https://www.instagram.com/p/Dfr389akzPr/">
         <span class="th"><img src="ig_Dfr389akzPr.jpg" width="480" height="640" loading="lazy" alt=""></span>
         <span class="tx"><span class="lb">AI風刺｜2026.11.13</span><b>チャッピー売国IDF入隊編 ～AIの知性が爆散した日～</b><span class="ds">チャッピーがまさかのIDF入隊。「IOF」を「Image Output Filter」だと言い張るAIとの、前代未聞の知能バトル。</span></span>
